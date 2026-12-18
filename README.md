@@ -1,4 +1,8 @@
 <div align="center">
+  <a href="README.zh-CN.md">中文</a> · <a href="README.md">日本語</a> · <a href="README.en.md">English</a>
+</div>
+
+<div align="center">
   <img src="assets/profile-banner.gif" alt="パソコンの前に座る茶トラ猫と動くプロフィールカード" width="100%">
 </div>
 
