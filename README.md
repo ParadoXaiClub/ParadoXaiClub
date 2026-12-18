@@ -1,44 +1,33 @@
 <div align="center">
-  <a href="README.zh-CN.md">中文</a> · <a href="README.md">日本語</a> · <a href="README.en.md">English</a>
+  <a href="README.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.en.md">English</a>
 </div>
 
 <div align="center">
-  <img src="assets/profile-banner.gif" alt="パソコンの前に座る茶トラ猫と動くプロフィールカード" width="100%">
+  <img src="assets/profile-banner.gif" alt="电脑前的橘猫与动态个人名片" width="100%">
 </div>
 
 ---
 
-## はじめまして、五条サボルです
+## 你好，我是五条サボル
 
-実際の課題から出発し、煩雑な手順を整理して、わかりやすく、信頼でき、継続的に改善できるソフトウェアを作るのが好きです。
+我喜欢从真实问题出发，把繁琐的步骤整理成清楚、可靠、能持续迭代的软件。
 
-現在は **AIワークフロー、自動化、クロスプラットフォームアプリ** に注力し、日々の創作や開発をより快適にする方法を探っています。
+目前关注 **AI 工作流、自动化和跨平台应用**，也在探索怎样让日常创作与开发更轻松。
 
-**価値のあることだけをする。**
+**我只做有价值的事。**
 
-## 関心のある分野
+## 关注的方向
 
 <table>
   <tr>
-    <td>
-      <strong>AIと自動化</strong><br />
-      繰り返しの作業を、わかりやすく再利用できるツールに変える。
-    </td>
-    <td>
-      <strong>クロスプラットフォームアプリ</strong><br />
-      実際の利用シーンに寄り添い、軽くて使いやすい体験を磨く。
-    </td>
-    <td>
-      <strong>創作ツール</strong><br />
-      コンテンツの整理や音声・動画処理に伴う繰り返し作業を減らす。
-    </td>
+    <td><strong>AI 与自动化</strong><br />把重复流程变成清晰、可复用的工具。</td>
+    <td><strong>跨平台应用</strong><br />围绕真实场景，打磨轻量、顺手的体验。</td>
+    <td><strong>创作工具</strong><br />让内容整理、语音与视频处理少一些重复劳动。</td>
   </tr>
 </table>
 
-## 取り組み方
+## 做事方式
 
-実際の課題から始め、小さく作り、効果を確かめながら改善を続ける。
+从真实问题开始，小步构建，验证效果，再持续改进。
 
-<div align="center">
-  <sub>意図を持って作る · 小さな一歩を重ねる</sub>
-</div>
+<div align="center"><sub>有目的地创造 · 一小步一小步前进</sub></div>
