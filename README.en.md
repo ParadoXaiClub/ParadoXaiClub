@@ -8,7 +8,7 @@
 
 ---
 
-## Hello, I'm 五条サボル
+## Hello, I'm 向之禹Nick
 
 I like starting with real problems and turning complicated steps into clear, reliable software that can keep improving.
 
